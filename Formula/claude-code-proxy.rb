@@ -1,26 +1,26 @@
 class ClaudeCodeProxy < Formula
   desc "Local proxy: Claude Code to ChatGPT subscription via Codex Responses API"
   homepage "https://github.com/raine/claude-code-proxy"
-  version "0.1.49"
+  version "0.1.50"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/raine/claude-code-proxy/releases/download/v0.1.49/claude-code-proxy-darwin-arm64.tar.gz"
-      sha256 "1ec7a82ec278dce256175dd41b452faea380e71c607e376a4a7b7fb54ad046f7"
+      url "https://github.com/raine/claude-code-proxy/releases/download/v0.1.50/claude-code-proxy-darwin-arm64.tar.gz"
+      sha256 "323e410c9a75ede624df50674741acac6a08ca1d8e3e069bc328db622e248ae9"
     else
-      url "https://github.com/raine/claude-code-proxy/releases/download/v0.1.49/claude-code-proxy-darwin-amd64.tar.gz"
-      sha256 "73101764d26859de4773d50b9cf0dc34e79a14172f97bb24f111f58db8253653"
+      url "https://github.com/raine/claude-code-proxy/releases/download/v0.1.50/claude-code-proxy-darwin-amd64.tar.gz"
+      sha256 "2b88494114e5a3906cdfdb2d2d86653b80e464a04a2f916a6eccf58f2fa60128"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/raine/claude-code-proxy/releases/download/v0.1.49/claude-code-proxy-linux-arm64.tar.gz"
-      sha256 "d5dd080c13eec691b8b1fd028bcb642dcc0dc7fe89268244e63466b413f057e0"
+      url "https://github.com/raine/claude-code-proxy/releases/download/v0.1.50/claude-code-proxy-linux-arm64.tar.gz"
+      sha256 "33819b7479a1c7ce4b30638e178300a8cdfae294c9f87e9a927f40efe7c30e83"
     else
-      url "https://github.com/raine/claude-code-proxy/releases/download/v0.1.49/claude-code-proxy-linux-amd64.tar.gz"
-      sha256 "fe2d7c8f15daa0b07e38135e33db2da4fc3914f5f72f55a2df9ed69f9d6a7622"
+      url "https://github.com/raine/claude-code-proxy/releases/download/v0.1.50/claude-code-proxy-linux-amd64.tar.gz"
+      sha256 "619867cff95edb135c1932f7265beb3ddcf72142920adc4a00dd23a0cde93d93"
     end
   end
 
